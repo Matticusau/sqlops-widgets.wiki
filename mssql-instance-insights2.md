@@ -1,5 +1,3 @@
-# MSSQL-Instance-Insights widget
-
 This collection of widgets are designed to provide insights into MSSQL Instance to further extend the built-in default widgets.
 
 Where possible all of these widgets will include more detail when you click *_Show Details_* from the widget menu.

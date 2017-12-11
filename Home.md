@@ -1,5 +1,3 @@
-# About sqlops-widgets
-
 sqlops-widegets is a collection of SQL Operations Studio Dashboard Widgets.
 
 SQL Operations Studio (sqlopsstudio) is the new cross-platform, cross-database open source tool released by Microsoft. The tool provides the ability to customise the dashboard with different widgets that are either built-in or custom. This project focuses on building some custom widgets to extend the functionality to include important information for DBA's and Developers.

@@ -1,4 +1,4 @@
-# Contents
+# Documents
 
 - [About](Home)
 - [Installation](Installation)

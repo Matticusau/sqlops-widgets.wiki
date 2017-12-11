@@ -1,5 +1,3 @@
-# Installation
-
 The sqlops-widgets extension can currently be installed/upgraded with the following methods
 
 ## Install/Upgrade Wizard
