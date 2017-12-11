@@ -1,1 +1,1 @@
-:dizzy: Copyright [@matticusau](https://github.com/Matticusau) 2017 :dizzy:
+:smirk: Copyright [@matticusau](https://github.com/Matticusau) 2017 :smirk:

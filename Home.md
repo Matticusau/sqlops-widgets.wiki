@@ -10,15 +10,15 @@ Read more about SQL Operations Studio in the following resources:
 
 The following example shows the Server Dashboard configured with some of our widgets.
 
-![Server Dashboard](docs/images/server-dashboard.png)
+![Server Dashboard](https://github.com/Matticusau/sqlops-widgets/tree/master/docs/images/server-dashboard.png)
 
 The following example shows the Database Dashboard configured with some built-in widgets and also our AlwaysOn Database RPO/RTO and Health Widget.
 
-![Database Dashboard](docs/images/database-dashboard1.png)
+![Database Dashboard](https://github.com/Matticusau/sqlops-widgets/tree/master/docs/images/database-dashboard1.png)
 
 An alternative Database Dashboard with database size and alwayson widgets
 
-![Database Dashboard2](docs/images/database-dashboard2.png)
+![Database Dashboard2](https://github.com/Matticusau/sqlops-widgets/tree/master/docs/images/database-dashboard2.png)
 
 ## Insights Included
 
