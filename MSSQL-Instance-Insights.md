@@ -2,7 +2,7 @@ This collection of widgets are designed to provide insights into MSSQL Instance 
 
 Where possible all of these widgets will include more detail when you click *_Show Details_* from the widget menu.
 
-![Show details](https://github.com/Matticusau/sqlops-widgets/tree/master/docs/images/show-detail.png)
+![Show details](https://github.com/Matticusau/sqlops-widgets/blob/master/docs/images/show-detail.png)
 
 ## Supported SQL Server Versions
 
@@ -19,11 +19,11 @@ If you find any issues using these widgets on these supported SQL Server version
 
 This Server Dashboard widget includes information on the top 10 waits for the SQL Instance. Information will be shown in the form of a bar chart.
 
-![mssql-instance-waits.png](https://github.com/Matticusau/sqlops-widgets/tree/master/docs/images/mssql-instance-insights/mssql-instance-waits.png)
+![mssql-instance-waits.png](https://github.com/Matticusau/sqlops-widgets/blob/master/docs/images/mssql-instance-insights/mssql-instance-waits.png)
 
 You can access more information about the waits in the detailed fly-out displayed when you select "..." on the widget.
 
-![mssql-instance-waits-details.png](https://github.com/Matticusau/sqlops-widgets/tree/master/docs/images/mssql-instance-insights/mssql-instance-waits-details.png)
+![mssql-instance-waits-details.png](https://github.com/Matticusau/sqlops-widgets/blob/master/docs/images/mssql-instance-insights/mssql-instance-waits-details.png)
 
 Credit for the query this widget is based on goes to [Paul Randal - Tell me where it hurts](https://www.sqlskills.com/blogs/paul/wait-statistics-or-please-tell-me-where-it-hurts/)
 
@@ -42,11 +42,11 @@ To enable this widget add the following json to either your user or workspace se
 
 This Server Dashboard widget includes information on the general system performance captured by the Extended Events System Health Session for the SQL Instance. Information will be shown in the form of a line chart. If the System Health Session is stopped or the instance has been restarted will affect the amount of data available for this widget.
 
-![mssql-instance-xelsystem.png](https://github.com/Matticusau/sqlops-widgets/tree/master/docs/images/mssql-instance-insights/mssql-instance-xelsystem.png)
+![mssql-instance-xelsystem.png](https://github.com/Matticusau/sqlops-widgets/blob/master/docs/images/mssql-instance-insights/mssql-instance-xelsystem.png)
 
 You can access more information in the detailed fly-out displayed when you select "..." on the widget.
 
-![mssql-instance-xelsystem-details.png](https://github.com/Matticusau/sqlops-widgets/tree/master/docs/images/mssql-instance-insights/mssql-instance-xelsystem-details.png)
+![mssql-instance-xelsystem-details.png](https://github.com/Matticusau/sqlops-widgets/blob/master/docs/images/mssql-instance-insights/mssql-instance-xelsystem-details.png)
 
 Credit for the query this widget is based on goes to [troubleshootingsql.com](https://troubleshootingsql.com/2013/08/02/powerview-and-system-health-session-system/)
 
@@ -67,11 +67,11 @@ To enable this widget add the following json to either your user or workspace se
 
 This Server Dashboard widget includes information on the IO performance captured by the Extended Events System Health Session for the SQL Instance. Information will be shown in the form of a line chart. If the System Health Session is stopped or the instance has been restarted will affect the amount of data available for this widget.
 
-![mssql-instance-xelio.png](https://github.com/Matticusau/sqlops-widgets/tree/master/docs/images/mssql-instance-insights/mssql-instance-xelio2.png)
+![mssql-instance-xelio.png](https://github.com/Matticusau/sqlops-widgets/blob/master/docs/images/mssql-instance-insights/mssql-instance-xelio2.png)
 
 You can access more information in the detailed fly-out displayed when you select "..." on the widget.
 
-![mssql-instance-xelio-details.png](https://github.com/Matticusau/sqlops-widgets/tree/master/docs/images/mssql-instance-insights/mssql-instance-xelio-details.png)
+![mssql-instance-xelio-details.png](https://github.com/Matticusau/sqlops-widgets/blob/master/docs/images/mssql-instance-insights/mssql-instance-xelio-details.png)
 
 Credit for the query this widget is based on goes to [troubleshootingsql.com](https://troubleshootingsql.com/2013/07/25/powerview-and-system-health-session-io-health/)
 
@@ -92,11 +92,11 @@ To enable this widget add the following json to either your user or workspace se
 
 This Server Dashboard widget includes information on the Memory performance captured by the Extended Events System Health Session for the SQL Instance. Information will be shown in the form of a line chart. If the System Health Session is stopped or the instance has been restarted will affect the amount of data available for this widget.
 
-![mssql-instance-xelmemory.png](https://github.com/Matticusau/sqlops-widgets/tree/master/docs/images/mssql-instance-insights/mssql-instance-xelmemory.png)
+![mssql-instance-xelmemory.png](https://github.com/Matticusau/sqlops-widgets/blob/master/docs/images/mssql-instance-insights/mssql-instance-xelmemory.png)
 
 You can access more information in the detailed fly-out displayed when you select "..." on the widget.
 
-![mssql-instance-xelmemory-details.png](https://github.com/Matticusau/sqlops-widgets/tree/master/docs/images/mssql-instance-insights/mssql-instance-xelmemory-details.png)
+![mssql-instance-xelmemory-details.png](https://github.com/Matticusau/sqlops-widgets/blob/master/docs/images/mssql-instance-insights/mssql-instance-xelmemory-details.png)
 
 Credit for the query this widget is based on goes to [troubleshootingsql.com](https://troubleshootingsql.com/2013/07/19/powerview-and-system-health-sessionsql-memory-health/)
 

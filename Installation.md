@@ -14,15 +14,15 @@ The best way to install these widgets is with the provided script.
 
     The installer will prompt you to install each widget package. Use the `-force` parameter to avoid the prompt.
 
-    ![install-prompts](https://github.com/Matticusau/sqlops-widgets/tree/master/docs/images/install-prompts.png)
+    ![install-prompts](https://github.com/Matticusau/sqlops-widgets/blob/master/docs/images/install-prompts.png)
 
     If you have any existing packages you will be prompted to upgrade them if a new version is provided. Use the `-force` parameter to avoid the prompt, or use `-OverwriteExisting` to re-install existing packages.
 
-    ![install-upgradeprompt](https://github.com/Matticusau/sqlops-widgets/tree/master/docs/images/install-upgradeprompt.png)
+    ![install-upgradeprompt](https://github.com/Matticusau/sqlops-widgets/blob/master/docs/images/install-upgradeprompt.png)
 
     Use the `$VerbosePreference` to control the verbose information output during install
 
-    ![install-verbose](https://github.com/Matticusau/sqlops-widgets/tree/master/docs/images/install-verbose.png)
+    ![install-verbose](https://github.com/Matticusau/sqlops-widgets/blob/master/docs/images/install-verbose.png)
 
 1. Once the install wizard has completed, follow the instructions below for configuring/enabling the widget.
 

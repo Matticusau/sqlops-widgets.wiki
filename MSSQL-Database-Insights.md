@@ -2,7 +2,7 @@ This collection of widgets are designed to provide insights into MSSQL Database 
 
 Where possible all of these widgets will include more detail when you click *_Show Details_* from the widget menu.
 
-![Show details](https://github.com/Matticusau/sqlops-widgets/tree/master/docs/images/show-detail.png)
+![Show details](https://github.com/Matticusau/sqlops-widgets/blob/master/docs/images/show-detail.png)
 
 ## Supported SQL Server Versions
 
@@ -19,11 +19,11 @@ If you find any issues using these widgets on these supported SQL Server version
 
 This Database Dashboard widget includes information on the current used space within a Database. Information will be shown in the form of a pie chart displaying the percentage of used space verses free space.
 
-![mssql-db-spaceused.png](https://github.com/Matticusau/sqlops-widgets/tree/master/docs/images/mssql-database-insights/mssql-db-spaceused.png)
+![mssql-db-spaceused.png](https://github.com/Matticusau/sqlops-widgets/blob/master/docs/images/mssql-database-insights/mssql-db-spaceused.png)
 
 You can access more information about the space usaged in the detailed fly-out displayed when you select "..." on the widget.
 
-![mssql-db-spaceused-details.png](https://github.com/Matticusau/sqlops-widgets/tree/master/docs/images/mssql-database-insights/mssql-db-spaceused-details.png)
+![mssql-db-spaceused-details.png](https://github.com/Matticusau/sqlops-widgets/blob/master/docs/images/mssql-database-insights/mssql-db-spaceused-details.png)
 
 To enable this widget add the following json to either your user or workspace settings in the *dashboard.database.widgets* section.
 
@@ -40,11 +40,11 @@ To enable this widget add the following json to either your user or workspace se
 
 This Database Dashboard widget includes information on the current used space within a Database broken down by the various file types (ROWS, LOG). Information will be shown in the form of a bar chart displaying the percentage of used space verses free space for each file type.
 
-![mssql-db-spaceused-filetype.png](https://github.com/Matticusau/sqlops-widgets/tree/master/docs/images/mssql-database-insights/mssql-db-spaceused-filetype.png)
+![mssql-db-spaceused-filetype.png](https://github.com/Matticusau/sqlops-widgets/blob/master/docs/images/mssql-database-insights/mssql-db-spaceused-filetype.png)
 
 You can access more information about the space usaged in the detailed fly-out displayed when you select "..." on the widget.
 
-![mssql-db-spaceused-details.png](https://github.com/Matticusau/sqlops-widgets/tree/master/docs/images/mssql-database-insights/mssql-db-spaceused-details.png)
+![mssql-db-spaceused-details.png](https://github.com/Matticusau/sqlops-widgets/blob/master/docs/images/mssql-database-insights/mssql-db-spaceused-details.png)
 
 To enable this widget add the following json to either your user or workspace settings in the *dashboard.database.widgets* section.
 
