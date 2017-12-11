@@ -24,6 +24,6 @@ An alternative Database Dashboard with database size and alwayson widgets
 
 The following insight packs are included in this project. For more info see the _README.md_ in each insight pack.
 
-- [AlwaysOn-Insights](alwayson-insights.md).
-- [MSSQL-Database-Insights](mssql-database-insights.md).
-- [MSSQL-Instance-Insights](mssql-instance-insights.md).
+- [AlwaysOn-Insights](Alwayson-Insights).
+- [MSSQL-Database-Insights](MSSQL-Database-Insights).
+- [MSSQL-Instance-Insights](MSSQL-Instance-Insights).
