@@ -2,7 +2,7 @@ This collection of widgets are designed to provide insights into AlwaysOn Availa
 
 Where possible all of these widgets will include more detail when you click *_Show Details_* from the widget menu.
 
-[[https://github.com/Matticusau/sqlops-widgets/tree/master/docs/images/show-detail.png|alt=Show details]]
+[[https://github.com/Matticusau/sqlops-widgets/tree/master/docs/images/show-detail.png|alt=showdetail]]
 
 ## Supported SQL Server Versions
 
