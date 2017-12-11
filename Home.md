@@ -1,4 +1,4 @@
-# sqlops-widgets Wiki
+# About sqlops-widgets
 
 sqlops-widegets is a collection of SQL Operations Studio Dashboard Widgets.
 
