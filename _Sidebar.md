@@ -1,7 +1,7 @@
 # Contents
 
-- [[Home|Home.md]]
-- [[Installation|Installation.md]]
+- [Home](Home)
+- [Installation](Installation)
 - Setup
   - [[Enable Widets in SQL Ops Studio|Enable-Insights.md]]
 - Insights
