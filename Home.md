@@ -1,5 +1,10 @@
 sqlops-widegets is a collection of SQL Operations Studio Dashboard Widgets.
 
+The project has matured with the support for the Extensions Marketplace in SQL Operations Studio March 2018 release. It has been broken into three separate projects and more to come.
+- [sqlops-alwayson-insights](https://github.com/Matticusau/sqlops-alwayson-insights)
+- [sqlops-mssql-instance-insights](https://github.com/Matticusau/sqlops-mssql-instance-insights)
+- [sqlops-mssql-db-insights](https://github.com/Matticusau/sqlops-mssql-db-insights)
+
 SQL Operations Studio (sqlopsstudio) is the new cross-platform, cross-database open source tool released by Microsoft. The tool provides the ability to customise the dashboard with different widgets that are either built-in or custom. This project focuses on building some custom widgets to extend the functionality to include important information for DBA's and Developers.
 
 Read more about SQL Operations Studio in the following resources:
